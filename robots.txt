@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://piyushprojects7.github.io/vodio-releases/sitemap.xml
