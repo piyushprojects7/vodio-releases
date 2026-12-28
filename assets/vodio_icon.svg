@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <rect x="12" y="12" width="232" height="232" rx="56" fill="#0E1117"/>
+  <rect x="14" y="14" width="228" height="228" rx="54" fill="none" stroke="#232A36" stroke-width="4"/>
+  <!-- Left geometric V arm -->
+  <path d="M68 68 L128 164" fill="none" stroke="#F8FAFC" stroke-width="30" stroke-linecap="round"/>
+  <!-- Right geometric V arm (Vodio signature orange) -->
+  <path d="M188 68 L128 164" fill="none" stroke="#FF6B1A" stroke-width="30" stroke-linecap="round"/>
+  <!-- Crisp download tray bar -->
+  <path d="M72 198 L184 198" fill="none" stroke="#F8FAFC" stroke-width="18" stroke-linecap="round"/>
+</svg>
