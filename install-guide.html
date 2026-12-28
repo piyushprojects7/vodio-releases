@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Install Guide — Vodio for Windows</title>
+  <meta name="description" content="Step-by-step installation guide for Vodio-Setup.exe on Windows 10 and 11, including Windows SmartScreen walkthrough, storage paths, and browser cookies setup." />
+  <link rel="canonical" href="https://piyushprojects7.github.io/vodio-releases/install-guide.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/vodio_icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="ambient-layer" aria-hidden="true">
+    <div class="ambient-orb ambient-orb-1"></div>
+  </div>
+
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">
+        <img src="assets/vodio_icon.svg" alt="Vodio logo" width="34" height="34" />
+        <span>VODIO</span>
+        <span class="brand-tag">WIN</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="install-guide.html" class="active">Install Guide</a></li>
+          <li><a href="changelog.html">Changelog</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+      <a href="https://github.com/piyushprojects7/vodio-releases/releases/latest" class="nav-cta" data-download-setup>
+        <i class="fa-solid fa-download" aria-hidden="true"></i>
+        <span>Vodio-Setup.exe</span>
+      </a>
+      <button type="button" class="nav-menu-btn" id="navMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="section-eyebrow">Documentation</p>
+        <h1>Install Guide</h1>
+        <p>Get Vodio running on Windows 10 or Windows 11 in under a minute — no Python, Node.js, or FFmpeg installation required.</p>
+      </div>
+    </section>
+
+    <section class="container" style="padding-bottom: 64px;">
+      <article class="doc-card reveal-card">
+        <h2>1. Download Vodio-Setup.exe</h2>
+        <p>Grab the latest signed-free official installer directly from GitHub Releases:</p>
+        <p style="margin-top: 16px;">
+          <a href="https://github.com/piyushprojects7/vodio-releases/releases/latest" class="btn-primary" data-download-setup>
+            <i class="fa-solid fa-download" aria-hidden="true"></i>
+            <span>Download Vodio-Setup.exe</span>
+          </a>
+        </p>
+      </article>
+
+      <article class="doc-card reveal-card">
+        <h2>2. Run the Installer (SmartScreen Prompt)</h2>
+        <ol>
+          <li>Double-click the downloaded <code>Vodio-Setup.exe</code>.</li>
+          <li>If Windows SmartScreen displays <em>&ldquo;Windows protected your PC&rdquo;</em>, click <strong>More info</strong>, then click <strong>Run anyway</strong>.</li>
+          <li>Follow the setup wizard. You can optionally check <strong>Create a desktop icon</strong>.</li>
+          <li>Launch Vodio from the Start Menu or Desktop shortcut.</li>
+        </ol>
+        <div class="callout">
+          <strong>Why does SmartScreen appear?</strong> Independent free apps without a paid EV code-signing certificate trigger this prompt until reputation builds. Always download exclusively from <code>github.com/piyushprojects7/vodio-releases</code>.
+        </div>
+      </article>
+
+      <article class="doc-card reveal-card">
+        <h2>3. Where Your Files &amp; Settings Are Stored</h2>
+        <ul>
+          <li><strong>App settings &amp; history:</strong> <code>%APPDATA%\Vodio\config.json</code> and <code>history.json</code>.</li>
+          <li><strong>Sidecar <code>yt-dlp.exe</code> updates:</strong> <code>%APPDATA%\Vodio\bin\yt-dlp.exe</code>.</li>
+          <li><strong>Default downloads folder:</strong> <code>D:\Vodio_Downloads</code> if your PC has a <code>D:\</code> drive, otherwise <code>%USERPROFILE%\Downloads\Vodio_Downloads</code>.</li>
+        </ul>
+      </article>
+
+      <article class="doc-card reveal-card">
+        <h2>4. Optional: Downloading Private or Age-Restricted Media</h2>
+        <p>Open <strong>Settings</strong> inside Vodio and select your logged-in browser (<strong>Chrome</strong>, <strong>Edge</strong>, <strong>Firefox</strong>, or <strong>Brave</strong>) under <em>Browser Session Cookies</em>. Vodio reads session cookies locally — you never type your password into the app.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="nav-brand">
+          <img src="assets/vodio_icon.svg" alt="Vodio logo" width="30" height="30" />
+          <span>VODIO</span>
+        </a>
+        <div class="footer-nav">
+          <a href="index.html">Overview</a>
+          <a href="install-guide.html">Install Guide</a>
+          <a href="changelog.html">Changelog</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="https://github.com/piyushprojects7/vodio-releases/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Piyush Projects. All rights reserved.</p>
+        <a href="https://piyushprojects.pages.dev" target="_blank" rel="noopener noreferrer" class="pp-developed-by">
+          <img src="assets/piyush-projects-icon.svg" alt="Piyush Projects" width="22" height="22" />
+          <span>This is developed by <strong>Piyush Projects</strong></span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>
