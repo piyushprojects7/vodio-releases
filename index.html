@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vodio for Windows — Fast, Local YouTube &amp; Instagram Downloader</title>
+  <meta name="description" content="Download Vodio-Setup.exe for Windows 10/11. Save YouTube 4K MP4 videos, Instagram Reels, and 320 kbps MP3 audio locally with FFmpeg bundled, zero ads, and automatic updates." />
+  <link rel="canonical" href="https://piyushprojects7.github.io/vodio-releases/" />
+  <meta property="og:title" content="Vodio for Windows — Fast, Local Media Downloader" />
+  <meta property="og:description" content="Download YouTube & Instagram videos and studio-grade MP3 audio straight to your PC. Zero pop-ups, FFmpeg bundled, built-in auto-updates." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/vodio_icon.png" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" type="image/svg+xml" href="assets/vodio_icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Vodio",
+    "operatingSystem": "Windows 10, Windows 11",
+    "applicationCategory": "MultimediaApplication",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "downloadUrl": "https://github.com/piyushprojects7/vodio-releases/releases/latest",
+    "publisher": { "@type": "Organization", "name": "Piyush Projects", "url": "https://piyushprojects.pages.dev" }
+  }
+  </script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="ambient-layer" aria-hidden="true">
+    <div class="ambient-grid"></div>
+    <div class="ambient-orb ambient-orb-1"></div>
+    <div class="ambient-orb ambient-orb-2"></div>
+    <div class="ambient-orb ambient-orb-3"></div>
+  </div>
+
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">
+        <img src="assets/vodio_icon.svg" alt="Vodio logo" width="34" height="34" />
+        <span>VODIO</span>
+        <span class="brand-tag">WIN</span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="active">Overview</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="install-guide.html">Install Guide</a></li>
+          <li><a href="changelog.html">Changelog</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+
+      <a href="https://github.com/piyushprojects7/vodio-releases/releases/latest" class="nav-cta" data-download-setup>
+        <i class="fa-solid fa-download" aria-hidden="true"></i>
+        <span>Vodio-Setup.exe</span>
+      </a>
+
+      <button type="button" class="nav-menu-btn" id="navMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill hero-reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Windows 10 / 11 • FFmpeg Bundled • <span data-latest-version>v1.0.2</span></span>
+          </div>
+          <h1 class="hero-title hero-reveal">
+            Download <span class="accent">faster.</span><br />
+            Keep every file on your PC.
+          </h1>
+          <p class="hero-sub hero-reveal">
+            Vodio is a native Windows desktop app for YouTube &amp; Instagram. Save 4K MP4 videos, Reels, and 320 kbps MP3 audio with album art directly to your drives — zero ads, zero shady web converters.
+          </p>
+          <div class="hero-actions hero-reveal">
+            <a href="https://github.com/piyushprojects7/vodio-releases/releases/latest" class="btn-primary" data-download-setup>
+              <i class="fa-solid fa-download" aria-hidden="true"></i>
+              <span>Download Vodio-Setup.exe</span>
+            </a>
+            <a href="install-guide.html" class="btn-secondary">
+              <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+              <span>Install Guide</span>
+            </a>
+          </div>
+          <div class="hero-meta hero-reveal">
+            <span><i class="fa-solid fa-circle-check ok" aria-hidden="true"></i> <span data-setup-size>~77 MB</span> Installer</span>
+            <span><i class="fa-solid fa-shield-halved ok" aria-hidden="true"></i> 100% Local Processing</span>
+            <span><i class="fa-solid fa-rotate ok" aria-hidden="true"></i> Silent Auto-Updates</span>
+          </div>
+        </div>
+
+        <!-- Single Focal Interactive Desktop Window Mockup -->
+        <div class="mockup-stage">
+          <div class="mockup-glow" aria-hidden="true"></div>
+          <div class="float-chip float-chip-top" id="floatChipTop">
+            <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+            <span>FFmpeg 9.0 Bundled</span>
+          </div>
+          <div class="float-chip float-chip-bottom" id="floatChipBottom">
+            <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+            <span>Zero Ads • Local CDN</span>
+          </div>
+
+          <div class="app-mockup" id="heroMockup" aria-label="Interactive preview of Vodio for Windows">
+            <div class="mockup-titlebar">
+              <div class="mockup-win-brand">
+                <img src="assets/vodio_icon.svg" alt="" width="16" height="16" />
+                <span>Vodio <span data-latest-version>v1.0.2</span> • Piyush Projects</span>
+              </div>
+              <div class="win-controls" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="mockup-body">
+              <div class="mockup-url-box">
+                <span class="mockup-url-text" id="mockUrl">https://youtube.com/watch?v=4k-showcase</span>
+                <span class="mockup-badge-yt" id="mockBadge">YOUTUBE</span>
+              </div>
+
+              <div class="mock-media-card">
+                <div class="mock-thumb" id="mockThumb">
+                  <span class="mock-thumb-play"><i class="fa-solid fa-play" aria-hidden="true"></i></span>
+                  <span class="mock-thumb-dur" id="mockDur">12:48</span>
+                </div>
+                <div>
+                  <div class="mock-media-title" id="mockTitle">Cinematic 4K HDR Showcase • Master</div>
+                  <div class="mock-media-meta" id="mockMeta">3840&times;2160 • 60 fps • Auto-merge AAC</div>
+                </div>
+              </div>
+
+              <div class="mockup-formats" role="group" aria-label="Preview format switcher">
+                <button type="button" class="fmt-btn active" data-mock-fmt="mp4">4K MP4</button>
+                <button type="button" class="fmt-btn" data-mock-fmt="mp3">MP3 320</button>
+                <button type="button" class="fmt-btn" data-mock-fmt="reel">IG Reel</button>
+              </div>
+
+              <div class="mockup-progress">
+                <div class="prog-head">
+                  <strong id="mockLabel">4K MP4 • Merging Video + Audio (FFmpeg)</strong>
+                  <span class="prog-pct" id="mockPct">84%</span>
+                </div>
+                <div class="prog-track">
+                  <div class="prog-fill" id="mockFill" style="width: 84%;"></div>
+                </div>
+                <div class="mockup-stats">
+                  <div>SPEED<strong id="mockSpeed">12.4 MB/s</strong></div>
+                  <div>ETA<strong id="mockEta">00:06</strong></div>
+                  <div>ENGINE<strong id="mockEngine">FFmpeg OK</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seamless Infinite Marquee -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item"><span class="marquee-dot"></span>4K / 1080p MP4 Merging</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Static FFmpeg Bundled</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>MP3 320 kbps &amp; WAV</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Embedded Album Art &amp; ID3 Tags</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Dynamic PC Folder Presets</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>YouTube &amp; Instagram Reels</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Zero Pop-Ups &amp; Zero Trackers</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>In-App Silent Updates</span>
+        <!-- Duplicate set for seamless loop -->
+        <span class="marquee-item"><span class="marquee-dot"></span>4K / 1080p MP4 Merging</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Static FFmpeg Bundled</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>MP3 320 kbps &amp; WAV</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Embedded Album Art &amp; ID3 Tags</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Dynamic PC Folder Presets</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>YouTube &amp; Instagram Reels</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Zero Pop-Ups &amp; Zero Trackers</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>In-App Silent Updates</span>
+      </div>
+    </div>
+
+    <!-- Features Bento -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header reveal-card">
+          <p class="section-eyebrow">Built for Desktop</p>
+          <h2 class="section-title">Everything bundled. Nothing sketchy.</h2>
+          <p class="section-desc">Designed to replace ad-heavy online downloaders with a fast, predictable Windows app that runs strictly on your hardware.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card span-7 reveal-card">
+            <div class="bento-icon"><i class="fa-solid fa-film" aria-hidden="true"></i></div>
+            <h3>True 4K MP4 Merging with Bundled FFmpeg</h3>
+            <p>YouTube serves high-res video and audio as separate streams. Vodio ships with the full static FFmpeg binary pre-installed so 4K, 2K, 1080p, and 720p downloads merge seamlessly — zero separate setup required.</p>
+            <div class="bento-visual">
+              <div class="pipeline-row">
+                <span class="pipe-node"><i class="fa-solid fa-video" aria-hidden="true"></i> 4K Video</span>
+                <span class="pipe-arrow">+</span>
+                <span class="pipe-node"><i class="fa-solid fa-volume-high" aria-hidden="true"></i> AAC Audio</span>
+                <span class="pipe-arrow">&rarr;</span>
+                <span class="pipe-node engine"><i class="fa-solid fa-gear" aria-hidden="true"></i> FFmpeg</span>
+                <span class="pipe-arrow">&rarr;</span>
+                <span class="pipe-node output"><i class="fa-solid fa-check" aria-hidden="true"></i> movie.mp4</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card span-5 reveal-card">
+            <div class="bento-icon"><i class="fa-solid fa-music" aria-hidden="true"></i></div>
+            <h3>Studio-Grade Audio &amp; Cover Art</h3>
+            <p>Extract MP3 (320 kbps / 192 kbps), untouched M4A, or lossless WAV. High-res thumbnails embed automatically as ID3 album art.</p>
+            <div class="bento-visual">
+              <div class="audio-mini">
+                <div class="audio-mini-left">
+                  <div class="mini-album"><i class="fa-solid fa-music" aria-hidden="true"></i></div>
+                  <div>
+                    <div style="font-size:13px;font-weight:600;">Studio Track.mp3</div>
+                    <div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);">320 kbps &bull; Cover Embedded</div>
+                  </div>
+                </div>
+                <div class="eq-bars" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card span-4 reveal-card">
+            <div class="bento-icon"><i class="fa-solid fa-folder-tree" aria-hidden="true"></i></div>
+            <h3>Dynamic Folder Presets</h3>
+            <p>Adapts to every PC's actual drives and user folders — safe fallback when no <code>D:\</code> drive exists.</p>
+            <div class="bento-visual">
+              <div class="chip-cluster">
+                <span class="mini-chip active">D:\Vodio_Downloads</span>
+                <span class="mini-chip">Downloads\Vodio</span>
+                <span class="mini-chip">Videos</span>
+                <span class="mini-chip">Music</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card span-4 reveal-card">
+            <div class="bento-icon"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i></div>
+            <h3>Live Download Telemetry</h3>
+            <p>Server-Sent Events stream exact %, MB/s speed, ETA, and merge stage in real time.</p>
+            <div class="bento-visual">
+              <div style="display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:11px;margin-bottom:8px;">
+                <span style="color:var(--muted);">TRANSFERRING</span>
+                <span style="color:var(--accent-2);">12.4 MB/s</span>
+              </div>
+              <div class="prog-track"><div class="prog-fill" style="width:76%;"></div></div>
+            </div>
+          </article>
+
+          <article class="bento-card span-4 reveal-card">
+            <div class="bento-icon"><i class="fa-solid fa-cookie-bite" aria-hidden="true"></i></div>
+            <h3>Optional Browser Cookies</h3>
+            <p>Read local cookies for private Reels or age-restricted YouTube videos — no passwords.</p>
+            <div class="bento-visual">
+              <div class="chip-cluster">
+                <span class="mini-chip">Chrome</span>
+                <span class="mini-chip">Edge</span>
+                <span class="mini-chip">Firefox</span>
+                <span class="mini-chip">Brave</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Local vs Web Comparison -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal-card">
+          <p class="section-eyebrow">Why Local Wins</p>
+          <h2 class="section-title">Vodio vs. free web converters</h2>
+        </div>
+
+        <div class="compare-wrap reveal-card">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Capability</th>
+                <th>Typical Web Sites</th>
+                <th>Vodio for Windows</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Pop-ups &amp; Malware Risk</td>
+                <td class="col-bad"><span class="tag-no">&times;</span>Fake buttons, redirects, adware</td>
+                <td class="col-good"><span class="tag-yes">&checkmark;</span>Zero ads, runs 100% locally</td>
+              </tr>
+              <tr>
+                <td>Audio Quality</td>
+                <td class="col-bad"><span class="tag-no">&times;</span>Capped or re-encoded at 128 kbps</td>
+                <td class="col-good"><span class="tag-yes">&checkmark;</span>320 kbps MP3, raw M4A &amp; lossless WAV</td>
+              </tr>
+              <tr>
+                <td>Video Resolution</td>
+                <td class="col-bad"><span class="tag-no">&times;</span>Often muted above 720p</td>
+                <td class="col-good"><span class="tag-yes">&checkmark;</span>Full 4K / 1080p with merged audio</td>
+              </tr>
+              <tr>
+                <td>Album Art &amp; Tags</td>
+                <td class="col-bad"><span class="tag-no">&times;</span>Missing artwork &amp; messy names</td>
+                <td class="col-good"><span class="tag-yes">&checkmark;</span>Auto-embedded cover art &amp; ID3 tags</td>
+              </tr>
+              <tr>
+                <td>Privacy &amp; Speed</td>
+                <td class="col-bad"><span class="tag-no">&times;</span>Remote queues &amp; URL logging</td>
+                <td class="col-good"><span class="tag-yes">&checkmark;</span>Direct CDN stream straight to your disk</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Auto-Update System -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal-card">
+          <p class="section-eyebrow">Built to Stay Working</p>
+          <h2 class="section-title">Two-layer updates without data loss.</h2>
+          <p class="section-desc">Settings, history, and downloaded files live under <code>%APPDATA%\Vodio\</code>, completely separate from the app installer.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal-card">
+            <div class="step-num">STEP 01</div>
+            <h3>Automatic Update Check</h3>
+            <p>Vodio checks the public releases channel on launch and notifies you whenever a newer installer is ready.</p>
+          </article>
+          <article class="step-card reveal-card">
+            <div class="step-num">STEP 02</div>
+            <h3>One-Click Silent Upgrade</h3>
+            <p>Clicking <strong>Update Now</strong> downloads the new <code>Vodio-Setup.exe</code>, updates in place, and restarts cleanly while keeping your config intact.</p>
+          </article>
+          <article class="step-card reveal-card">
+            <div class="step-num">STEP 03</div>
+            <h3>Independent Engine Updates</h3>
+            <p>Update the standalone <code>yt-dlp.exe</code> sidecar in Settings whenever YouTube or Instagram tweak their streaming formats.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header reveal-card">
+          <p class="section-eyebrow">FAQ</p>
+          <h2 class="section-title">Common questions</h2>
+        </div>
+
+        <div class="faq-list reveal-card">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Why does Windows SmartScreen warn me on first install?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Because Vodio is distributed free and independently without a paid code-signing certificate yet, Windows displays an &ldquo;Unknown publisher&rdquo; prompt. Click <strong>More info &rarr; Run anyway</strong> to install. See the full <a href="install-guide.html">Install Guide</a>.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do I need to install Python or FFmpeg separately?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                No. <code>Vodio-Setup.exe</code> bundles the complete runtime and static <code>ffmpeg.exe</code> inside the installer so everything works immediately after setup.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What if my PC only has a C: drive?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Vodio automatically detects your available drives and defaults to <code>Downloads\Vodio_Downloads</code> when no <code>D:\</code> drive exists. Quick-folder presets adapt to your machine automatically.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Does Vodio collect my download history or URLs?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Never. Vodio has no cloud backend, analytics, or ads. Your history and settings stay locally inside <code>%APPDATA%\Vodio\</code>. Read our <a href="privacy.html">Privacy Policy</a>.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <section class="container">
+      <div class="cta-banner reveal-card">
+        <div>
+          <h2>Ready for ad-free downloads on Windows?</h2>
+          <p>Install Vodio once, get bundled FFmpeg, crisp native performance, and automatic updates straight to your PC.</p>
+        </div>
+        <a href="https://github.com/piyushprojects7/vodio-releases/releases/latest" class="btn-primary" data-download-setup>
+          <i class="fa-solid fa-download" aria-hidden="true"></i>
+          <span>Download Vodio-Setup.exe</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="nav-brand">
+          <img src="assets/vodio_icon.svg" alt="Vodio logo" width="30" height="30" />
+          <span>VODIO</span>
+        </a>
+        <div class="footer-nav">
+          <a href="index.html">Overview</a>
+          <a href="install-guide.html">Install Guide</a>
+          <a href="changelog.html">Changelog</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="https://github.com/piyushprojects7/vodio-releases/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Piyush Projects. All rights reserved.</p>
+        <a href="https://piyushprojects.pages.dev" target="_blank" rel="noopener noreferrer" class="pp-developed-by">
+          <img src="assets/piyush-projects-icon.svg" alt="Piyush Projects" width="22" height="22" />
+          <span>This is developed by <strong>Piyush Projects</strong></span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>
