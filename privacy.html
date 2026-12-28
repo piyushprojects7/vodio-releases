@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Vodio for Windows</title>
+  <meta name="description" content="Vodio runs 100% locally on your Windows PC with zero telemetry, zero ads, and zero cloud tracking." />
+  <link rel="canonical" href="https://piyushprojects7.github.io/vodio-releases/privacy.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/vodio_icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="ambient-layer" aria-hidden="true">
+    <div class="ambient-orb ambient-orb-1"></div>
+  </div>
+
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">
+        <img src="assets/vodio_icon.svg" alt="Vodio logo" width="34" height="34" />
+        <span>VODIO</span>
+        <span class="brand-tag">WIN</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="install-guide.html">Install Guide</a></li>
+          <li><a href="changelog.html">Changelog</a></li>
+          <li><a href="privacy.html" class="active">Privacy</a></li>
+        </ul>
+      </nav>
+      <a href="https://github.com/piyushprojects7/vodio-releases/releases/latest" class="nav-cta" data-download-setup>
+        <i class="fa-solid fa-download" aria-hidden="true"></i>
+        <span>Vodio-Setup.exe</span>
+      </a>
+      <button type="button" class="nav-menu-btn" id="navMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="section-eyebrow">Privacy First</p>
+        <h1>Privacy Policy</h1>
+        <p>Vodio is engineered to run completely on your laptop — no accounts, no analytics, and no remote servers storing your activity.</p>
+      </div>
+    </section>
+
+    <section class="container" style="padding-bottom: 64px;">
+      <article class="doc-card reveal-card">
+        <h2>Zero Data Collection</h2>
+        <p>Vodio does not send your URLs, download history, filenames, IP address, or personal settings to Piyush Projects or any third-party analytics server.</p>
+      </article>
+
+      <article class="doc-card reveal-card">
+        <h2>Network Requests Vodio Makes</h2>
+        <ul>
+          <li><strong>Media downloads:</strong> Connects directly from your PC to the source platform (YouTube / Instagram CDNs) when you fetch or download a link.</li>
+          <li><strong>App update checks:</strong> Queries GitHub's public Releases API (<code>api.github.com/repos/piyushprojects7/vodio-releases/releases/latest</code>) to check if a newer version exists.</li>
+          <li><strong>Engine updates:</strong> Only when you click <em>Update yt-dlp</em>, downloads the official <code>yt-dlp.exe</code> release from GitHub.</li>
+        </ul>
+      </article>
+
+      <article class="doc-card reveal-card">
+        <h2>Browser Cookies</h2>
+        <p>Browser cookie access is <strong>disabled by default</strong> (<code>none</code>). If you enable it in Settings, Vodio reads session cookies locally from your chosen browser solely to authenticate your own download requests. Cookies are never uploaded or stored outside your browser.</p>
+      </article>
+
+      <article class="doc-card reveal-card">
+        <h2>Local Storage</h2>
+        <p>Your preferences and recent download history are saved locally in <code>%APPDATA%\Vodio\</code>. You can clear history inside the app at any time or delete that folder after uninstalling.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="nav-brand">
+          <img src="assets/vodio_icon.svg" alt="Vodio logo" width="30" height="30" />
+          <span>VODIO</span>
+        </a>
+        <div class="footer-nav">
+          <a href="index.html">Overview</a>
+          <a href="install-guide.html">Install Guide</a>
+          <a href="changelog.html">Changelog</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="https://github.com/piyushprojects7/vodio-releases/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Piyush Projects. All rights reserved.</p>
+        <a href="https://piyushprojects.pages.dev" target="_blank" rel="noopener noreferrer" class="pp-developed-by">
+          <img src="assets/piyush-projects-icon.svg" alt="Piyush Projects" width="22" height="22" />
+          <span>This is developed by <strong>Piyush Projects</strong></span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>
