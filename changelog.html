@@ -57,39 +57,15 @@
     <section class="container" style="padding-bottom: 64px;">
       <article class="doc-card reveal-card">
         <div class="version-head">
-          <h2>v1.0.2</h2>
-          <span class="ver-badge latest">Latest &bull; 2026-12-28</span>
-        </div>
-        <ul>
-          <li>Added Windows taskbar identity (<code>SetCurrentProcessExplicitAppUserModelID</code>) so Windows always binds the taskbar button to the custom Vodio icon.</li>
-          <li>Moved public downloads &amp; auto-update checks to the dedicated public <code>piyushprojects7/vodio-releases</code> repo while keeping source code private.</li>
-          <li>Added direct <strong>View Releases &amp; Changelog</strong> link inside Settings.</li>
-          <li>Updated footer attribution with the official compact Piyush Projects logo icon.</li>
-          <li>Launched official Vodio PC-first website on GitHub Pages with live release detection.</li>
-        </ul>
-      </article>
-
-      <article class="doc-card reveal-card">
-        <div class="version-head">
-          <h2>v1.0.1</h2>
-          <span class="ver-badge">2026-12-28</span>
-        </div>
-        <ul>
-          <li><strong>Fixed FFmpeg missing error:</strong> Replaced the Chocolatey shim in CI with the full static <code>ffmpeg-release-essentials.zip</code> binary from <code>gyan.dev</code> (~77 MB installer with verified FFmpeg bundled).</li>
-          <li><strong>Added custom Vodio icon:</strong> Replaced PyInstaller's default Python icon with the geometric V + download tray icon across the app, installer, and favicon.</li>
-          <li><strong>Dynamic folder presets:</strong> Quick folders now adapt automatically to each PC's available drives and user folders with safe fallback to <code>Downloads\Vodio_Downloads</code>.</li>
-        </ul>
-      </article>
-
-      <article class="doc-card reveal-card">
-        <div class="version-head">
           <h2>v1.0.0</h2>
-          <span class="ver-badge">2026-12-28</span>
+          <span class="ver-badge latest">Latest &bull; Public Launch &bull; 2026-12-29</span>
         </div>
         <ul>
-          <li>Initial Windows desktop release built with <code>pywebview</code> (WebView2), Flask, <code>yt-dlp</code>, Mutagen, Pillow, PyInstaller, and Inno Setup 6.</li>
-          <li>Added persistent <code>%APPDATA%\Vodio\</code> user storage so updates never erase settings or history.</li>
-          <li>Added in-app GitHub Releases update checker and standalone <code>yt-dlp.exe</code> updater.</li>
+          <li><strong>Vercel Dark Desktop UI:</strong> Pure <code>#000000</code> canvas, crisp hairlines, high-contrast white CTAs, and clean History &amp; Settings drawers.</li>
+          <li><strong>Full Static FFmpeg Bundled:</strong> Ready out of the box for 4K/1080p MP4 video+audio merging and MP3 (320/192 kbps), M4A, and WAV extraction.</li>
+          <li><strong>Custom Vodio Icon &amp; Taskbar Binding:</strong> Geometric V + download tray icon with <code>SetCurrentProcessExplicitAppUserModelID</code> so Windows always groups under Vodio's icon.</li>
+          <li><strong>Dynamic Folder Presets:</strong> Adapts automatically to each PC's real drives and user folders with safe fallback to <code>Downloads\Vodio_Downloads</code>.</li>
+          <li><strong>Built-In Auto-Updates:</strong> Checks public <code>piyushprojects7/vodio-releases</code> and installs updates silently while preserving settings in <code>%APPDATA%\Vodio\</code>.</li>
         </ul>
       </article>
     </section>
