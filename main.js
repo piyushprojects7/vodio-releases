@@ -221,7 +221,7 @@
         clearProps: "transform",
         scrollTrigger: {
           trigger: el,
-          start: "top 88%",
+          start: "top 95%",
           once: true,
         },
       });
