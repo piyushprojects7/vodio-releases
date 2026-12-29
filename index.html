@@ -69,22 +69,22 @@
   </header>
 
   <main id="main">
-    <!-- Hero -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
+    <!-- Hero (Obsidian x Reflect centered flagship showcase on Vercel Dark) -->
+    <section class="hero hero-centered">
+      <div class="container">
+        <div class="hero-copy-center">
           <div class="status-pill hero-reveal">
             <span class="status-dot" aria-hidden="true"></span>
             <span>Windows 10 / 11 • FFmpeg Bundled • <span data-latest-version>v1.0.2</span></span>
           </div>
-          <h1 class="hero-title hero-reveal">
+          <h1 class="hero-title hero-title-center hero-reveal">
             Download <span class="accent">faster.</span><br />
             Keep every file on your PC.
           </h1>
-          <p class="hero-sub hero-reveal">
-            Vodio is a native Windows desktop app for YouTube &amp; Instagram. Save 4K MP4 videos, Reels, and 320 kbps MP3 audio with album art directly to your drives — zero ads, zero shady web converters.
+          <p class="hero-sub hero-sub-center hero-reveal">
+            Native Windows desktop app for YouTube &amp; Instagram. Save 4K MP4 videos, Reels, and 320 kbps MP3 audio with album art straight to your drives — zero ads, zero shady web converters.
           </p>
-          <div class="hero-actions hero-reveal">
+          <div class="hero-actions hero-actions-center hero-reveal">
             <a href="https://github.com/piyushprojects7/vodio-releases/releases/latest" class="btn-primary" data-download-setup>
               <i class="fa-solid fa-download" aria-hidden="true"></i>
               <span>Download Vodio-Setup.exe</span>
@@ -94,15 +94,16 @@
               <span>Install Guide</span>
             </a>
           </div>
-          <div class="hero-meta hero-reveal">
+          <div class="hero-meta hero-meta-center hero-reveal">
             <span><i class="fa-solid fa-circle-check ok" aria-hidden="true"></i> <span data-setup-size>~77 MB</span> Installer</span>
             <span><i class="fa-solid fa-shield-halved ok" aria-hidden="true"></i> 100% Local Processing</span>
             <span><i class="fa-solid fa-rotate ok" aria-hidden="true"></i> Silent Auto-Updates</span>
           </div>
         </div>
 
-        <!-- Single Focal Interactive Desktop Window Mockup -->
-        <div class="mockup-stage">
+        <!-- Reflect-inspired Full-Width Glowing Product Demo Stage -->
+        <div class="mockup-stage mockup-stage-wide">
+          <div class="horizon-arc" aria-hidden="true"></div>
           <div class="mockup-glow" aria-hidden="true"></div>
           <div class="float-chip float-chip-top" id="floatChipTop">
             <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
@@ -113,7 +114,7 @@
             <span>Zero Ads • Local CDN</span>
           </div>
 
-          <div class="app-mockup" id="heroMockup" aria-label="Interactive preview of Vodio for Windows">
+          <div class="app-mockup app-mockup-wide" id="heroMockup" aria-label="Interactive preview of Vodio for Windows">
             <div class="mockup-titlebar">
               <div class="mockup-win-brand">
                 <img src="assets/vodio_icon.svg" alt="" width="16" height="16" />
@@ -123,41 +124,56 @@
                 <span></span><span></span><span></span>
               </div>
             </div>
-            <div class="mockup-body">
-              <div class="mockup-url-box">
-                <span class="mockup-url-text" id="mockUrl">https://youtube.com/watch?v=4k-showcase</span>
-                <span class="mockup-badge-yt" id="mockBadge">YOUTUBE</span>
-              </div>
 
-              <div class="mock-media-card">
-                <div class="mock-thumb" id="mockThumb">
-                  <span class="mock-thumb-play"><i class="fa-solid fa-play" aria-hidden="true"></i></span>
-                  <span class="mock-thumb-dur" id="mockDur">12:48</span>
+            <div class="mockup-wide-layout">
+              <!-- Compact sidebar (Obsidian desktop window feel) -->
+              <aside class="mock-sidebar" aria-hidden="true">
+                <div class="mock-side-item active"><i class="fa-solid fa-download"></i> Downloader</div>
+                <div class="mock-side-item"><i class="fa-solid fa-clock-rotate-left"></i> Library</div>
+                <div class="mock-side-item"><i class="fa-solid fa-folder"></i> Folders</div>
+                <div class="mock-side-item"><i class="fa-solid fa-sliders"></i> Settings</div>
+                <div class="mock-side-foot">
+                  <span class="status-dot"></span> FFmpeg OK
                 </div>
-                <div>
-                  <div class="mock-media-title" id="mockTitle">Cinematic 4K HDR Showcase • Master</div>
-                  <div class="mock-media-meta" id="mockMeta">3840&times;2160 • 60 fps • Auto-merge AAC</div>
-                </div>
-              </div>
+              </aside>
 
-              <div class="mockup-formats" role="group" aria-label="Preview format switcher">
-                <button type="button" class="fmt-btn active" data-mock-fmt="mp4">4K MP4</button>
-                <button type="button" class="fmt-btn" data-mock-fmt="mp3">MP3 320</button>
-                <button type="button" class="fmt-btn" data-mock-fmt="reel">IG Reel</button>
-              </div>
+              <!-- Main interactive workspace -->
+              <div class="mockup-body">
+                <div class="mockup-url-box">
+                  <span class="mockup-url-text" id="mockUrl">https://youtube.com/watch?v=4k-showcase</span>
+                  <span class="mockup-badge-yt" id="mockBadge">YOUTUBE</span>
+                </div>
 
-              <div class="mockup-progress">
-                <div class="prog-head">
-                  <strong id="mockLabel">4K MP4 • Merging Video + Audio (FFmpeg)</strong>
-                  <span class="prog-pct" id="mockPct">84%</span>
+                <div class="mock-media-card">
+                  <div class="mock-thumb" id="mockThumb">
+                    <span class="mock-thumb-play"><i class="fa-solid fa-play" aria-hidden="true"></i></span>
+                    <span class="mock-thumb-dur" id="mockDur">12:48</span>
+                  </div>
+                  <div>
+                    <div class="mock-media-title" id="mockTitle">Cinematic 4K HDR Showcase • Master</div>
+                    <div class="mock-media-meta" id="mockMeta">3840&times;2160 • 60 fps • Auto-merge AAC</div>
+                  </div>
                 </div>
-                <div class="prog-track">
-                  <div class="prog-fill" id="mockFill" style="width: 84%;"></div>
+
+                <div class="mockup-formats" role="group" aria-label="Preview format switcher">
+                  <button type="button" class="fmt-btn active" data-mock-fmt="mp4">4K MP4</button>
+                  <button type="button" class="fmt-btn" data-mock-fmt="mp3">MP3 320</button>
+                  <button type="button" class="fmt-btn" data-mock-fmt="reel">IG Reel</button>
                 </div>
-                <div class="mockup-stats">
-                  <div>SPEED<strong id="mockSpeed">12.4 MB/s</strong></div>
-                  <div>ETA<strong id="mockEta">00:06</strong></div>
-                  <div>ENGINE<strong id="mockEngine">FFmpeg OK</strong></div>
+
+                <div class="mockup-progress">
+                  <div class="prog-head">
+                    <strong id="mockLabel">4K MP4 • Merging Video + Audio (FFmpeg)</strong>
+                    <span class="prog-pct" id="mockPct">84%</span>
+                  </div>
+                  <div class="prog-track">
+                    <div class="prog-fill" id="mockFill" style="width: 84%;"></div>
+                  </div>
+                  <div class="mockup-stats">
+                    <div>SPEED<strong id="mockSpeed">12.4 MB/s</strong></div>
+                    <div>ETA<strong id="mockEta">00:06</strong></div>
+                    <div>ENGINE<strong id="mockEngine">FFmpeg OK</strong></div>
+                  </div>
                 </div>
               </div>
             </div>
