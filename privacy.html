@@ -12,6 +12,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <link rel="stylesheet" href="styles.css" />
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J5V7WBVKXC"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-J5V7WBVKXC', { anonymize_ip: true });
+  </script>
 </head>
 <body>
   <a href="#main" class="skip-link">Skip to content</a>
@@ -56,8 +64,12 @@
 
     <section class="container" style="padding-bottom: 64px;">
       <article class="doc-card reveal-card">
-        <h2>Zero Data Collection</h2>
-        <p>Vodio does not send your URLs, download history, filenames, IP address, or personal settings to Piyush Projects or any third-party analytics server.</p>
+        <h2>Minimal Anonymous Analytics</h2>
+        <p>Vodio <strong>never</strong> collects your download URLs, media titles, download history, filenames, or personal information.</p>
+        <ul>
+          <li><strong>Website:</strong> Uses Google Analytics 4 (with anonymized IP) to count page visits and <code>Vodio-Setup.exe</code> download clicks.</li>
+          <li><strong>Desktop App:</strong> On first launch of each version, sends a single anonymous <code>app_install</code> event containing only the app version and an anonymous random ID. You can disable this anytime in <strong>Settings</strong>.</li>
+        </ul>
       </article>
 
       <article class="doc-card reveal-card">
