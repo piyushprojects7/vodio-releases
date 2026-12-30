@@ -54,6 +54,18 @@
   }
   hydrateLatestRelease();
 
+  // Track Vodio-Setup.exe download button clicks in GA4
+  document.querySelectorAll("[data-download-setup]").forEach((el) => {
+    el.addEventListener("click", () => {
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "file_download_click", {
+          file_name: "Vodio-Setup.exe",
+          link_url: el.href || FALLBACK_URL,
+        });
+      }
+    });
+  });
+
   // 3. Interactive Desktop Window Mockup (Format Switcher + Telemetry)
   const formatPresets = {
     mp4: {
